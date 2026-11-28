@@ -112,8 +112,7 @@ def method():
 
 
 def covers():
-    for src, dst in [('tacit-cover', 'tacit'), ('azor-cover', 'azor'), ('gh-sift', 'sift'), ('cleate-cover', 'cleate'),
-                     ('stakr-cover', 'stakr'), ('gh-she', 'she'), ('gh-beast', 'beast'), ('gh-pour', 'pour')]:
+    for src, dst in [('tacit-cover', 'tacit'), ('gh-sift', 'sift'), ('gh-she', 'she'), ('gh-beast', 'beast'), ('gh-pour', 'pour')]:
         shutil.copy(SITE / 'work' / f'{src}.jpg', OUT / f'{dst}.jpg')
 
 

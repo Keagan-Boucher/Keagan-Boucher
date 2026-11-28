@@ -6,7 +6,6 @@
 <p align="center">
   <a href="https://keaganboucher.com"><img src="https://img.shields.io/badge/Portfolio-keaganboucher.com-9A0000?style=for-the-badge&labelColor=320000" alt="Portfolio" /></a>
   <a href="https://keaganboucher.com/manifesto/"><img src="https://img.shields.io/badge/Read-my_manifesto-9A0000?style=for-the-badge&labelColor=320000" alt="Manifesto" /></a>
-  <a href="https://www.behance.net/keaganboucher"><img src="https://img.shields.io/badge/Behance-case_studies-9A0000?style=for-the-badge&labelColor=320000" alt="Behance" /></a>
   <a href="https://www.linkedin.com/in/keagan-boucher/"><img src="https://img.shields.io/badge/LinkedIn-keagan--boucher-9A0000?style=for-the-badge&labelColor=320000" alt="LinkedIn" /></a>
   <a href="mailto:keaganbouchergo@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-9A0000?style=for-the-badge&labelColor=320000" alt="Email" /></a>
 </p>
@@ -17,29 +16,29 @@ I'm a designer, and I write my own code. I've never managed to keep the two apar
 
 <img src="assets/t-work.svg" width="100%" alt="Selected work" />
 
-<a href="https://www.behance.net/gallery/258211685/Tacit-AI-Recruiter-Dashboard-UX-Case-Study"><img src="assets/tacit.jpg" width="100%" alt="Tacit dashboard on a laptop, leading with a candidate under the line Someone you forgot" /></a>
+<a href="https://tacit.keaganboucher.com"><img src="assets/tacit.jpg" width="100%" alt="Tacit dashboard on a laptop, leading with a candidate under the line Someone you forgot" /></a>
 
 ### Tacit &nbsp;<sub>`IN PRODUCTION`</sub>
-**A recruiter dashboard that remembers every interview.** The whole loop in one project: research with a working IT recruiter, the design, and the full-stack build with its AI pipeline. Tacit reads interview notes and suggests; the recruiter decides. It's now being built into a real product, so the code is private while that happens.
+**A recruiter dashboard that remembers every interview.** Solo full-stack build: a React and TypeScript front end, an Express API on Firebase, and an AI pipeline that reads interview notes and suggests while the recruiter decides. It's now being built into a real product, so the code is private while that happens.
 
-[Case study ›](https://www.behance.net/gallery/258211685/Tacit-AI-Recruiter-Dashboard-UX-Case-Study) &nbsp;·&nbsp; [Live demo ›](https://tacit.keaganboucher.com)<br>
-<sub>React · TypeScript · Express · Firebase · OpenAI API · Playwright · Docker · Vitest</sub>
+[Live demo ›](https://tacit.keaganboucher.com)<br>
+<sub>React · TypeScript · Express · Firebase · OpenAI API · TanStack Query · Zod · Playwright · Docker · Vitest</sub>
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <a href="https://www.behance.net/gallery/250921015/Azor-AI-Assisted-Tournament-Judge-Companion"><img src="assets/azor.jpg" alt="Azor judge app on a phone showing a player call and a slow-play flag" /></a>
-      <h3>Azor</h3>
-      <b>An AI listening aid for tournament judges.</b> A case study on making an AI feature that judges will trust, tested with five participants before a line of code.<br><br>
-      <a href="https://www.behance.net/gallery/250921015/Azor-AI-Assisted-Tournament-Judge-Companion">Case study ›</a><br>
-      <sub>Figma · User research · Usability testing</sub>
-    </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Keagan-Boucher/SIFT"><img src="assets/sift.jpg" alt="Sift on a phone asking what are you pricing, with three suggested shops" /></a>
       <h3>Sift &nbsp;<sub><code>IN DEVELOPMENT</code></sub></h3>
       <b>Price comparison for any shop you name.</b> A five-tier scraping pipeline that scores every match and asks when it's unsure, with 62 passing backend tests.<br><br>
       <a href="https://github.com/Keagan-Boucher/SIFT">Repository ›</a><br>
       <sub>React Native · Expo · TypeScript · Zustand · Firebase · Playwright · Docker</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Keagan-Boucher/SheIsDesign"><img src="assets/she.jpg" alt="She is Design" /></a>
+      <h3>She is Design &nbsp;<sub><code>GROUP</code></sub></h3>
+      <b>A community platform for female design students.</b> A React and Electron front end on an ASP.NET Core API with PostgreSQL, tested with Jest and xUnit.<br><br>
+      <a href="https://github.com/Keagan-Boucher/SheIsDesign">Repository ›</a><br>
+      <sub>React · C# · ASP.NET Core · Entity Framework Core · PostgreSQL · Tailwind CSS</sub>
     </td>
   </tr>
 </table>
@@ -55,26 +54,6 @@ I'm a designer, and I write my own code. I've never managed to keep the two apar
 <table>
   <tr>
     <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/258212149/Cleate-OCD-Accessible-Reassurance-App-UX-Case-Study"><img src="assets/cleate.jpg" alt="Three Cleate screens" /></a><br>
-      <b><a href="https://www.behance.net/gallery/258212149/Cleate-OCD-Accessible-Reassurance-App-UX-Case-Study">Cleate</a></b><br>
-      A reassurance app for people with OCD.<br>
-      <sub>UX research · Accessibility</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://www.behance.net/gallery/258212913/STAKR-Offline-First-Inventory-UX-Case-Study"><img src="assets/stakr.jpg" alt="Stakr tablet app with a countdown to doors opening" /></a><br>
-      <b><a href="https://www.behance.net/gallery/258212913/STAKR-Offline-First-Inventory-UX-Case-Study">Stakr</a></b> <sub>group</sub><br>
-      Offline stock counting for convention stalls.<br>
-      <sub>Service design · Offline-first</sub>
-    </td>
-    <td width="33%" valign="top">
-      <a href="https://github.com/Keagan-Boucher/SheIsDesign"><img src="assets/she.jpg" alt="She is Design" /></a><br>
-      <b><a href="https://github.com/Keagan-Boucher/SheIsDesign">She is Design</a></b> <sub>group</sub><br>
-      A community platform for female design students.<br>
-      <sub>React · ASP.NET Core · PostgreSQL</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="33%" valign="top">
       <a href="https://github.com/Keagan-Boucher/Formative-One-BeastBinder"><img src="assets/beast.jpg" alt="BeastBinder" /></a><br>
       <b><a href="https://github.com/Keagan-Boucher/Formative-One-BeastBinder">BeastBinder</a></b><br>
       A D&amp;D monster companion for Dungeon Masters.<br>
@@ -87,7 +66,7 @@ I'm a designer, and I write my own code. I've never managed to keep the two apar
       <sub>MongoDB · Express · React · Node · Stripe</sub>
     </td>
     <td width="33%" valign="middle" align="center">
-      <a href="https://keaganboucher.com/#work"><b>Everything else<br>lives on the site ›</b></a>
+      <a href="https://github.com/Keagan-Boucher?tab=repositories"><b>Every repository ›</b></a>
     </td>
   </tr>
 </table>
