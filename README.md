@@ -20,7 +20,7 @@ I'm a designer, and I write my own code. I've never managed to keep the two apar
 <a href="https://tacit.keaganboucher.com"><img src="assets/tacit.jpg" width="100%" alt="Tacit dashboard on a laptop, leading with a candidate under the line Someone you forgot" /></a>
 
 ### Tacit &nbsp;<sub>`IN PRODUCTION`</sub>
-**A recruiter dashboard that remembers every interview.** Solo full-stack build: a React and TypeScript front end, an Express API on Firebase, and an AI pipeline that reads interview notes and suggests while the recruiter decides. It's now being built into a real product, so the code is private while that happens.
+**A recruiter dashboard that remembers every interview.** Solo full-stack build: a React and TypeScript front end, an Express API on Firebase, and an AI pipeline that reads interview notes and suggests while the recruiter decides. It's now being built into a real product, so the code is private while that happens. I can share it with you under an NDA. [Email me](mailto:keaganbouchergo@gmail.com) to ask.
 
 [Live demo ›](https://tacit.keaganboucher.com)<br>
 <sub>React · TypeScript · Express · Firebase · OpenAI API · TanStack Query · Zod · Playwright · Docker · Vitest</sub>
