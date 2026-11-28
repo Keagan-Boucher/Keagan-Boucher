@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://keaganboucher.com"><img src="https://img.shields.io/badge/Portfolio-keaganboucher.com-9A0000?style=for-the-badge&labelColor=320000" alt="Portfolio" /></a>
   <a href="https://keaganboucher.com/manifesto/"><img src="https://img.shields.io/badge/Read-my_manifesto-9A0000?style=for-the-badge&labelColor=320000" alt="Manifesto" /></a>
+  <a href="https://www.behance.net/keaganboucher"><img src="https://img.shields.io/badge/Behance-case_studies-9A0000?style=for-the-badge&labelColor=320000" alt="Behance" /></a>
   <a href="https://www.linkedin.com/in/keagan-boucher/"><img src="https://img.shields.io/badge/LinkedIn-keagan--boucher-9A0000?style=for-the-badge&labelColor=320000" alt="LinkedIn" /></a>
   <a href="mailto:keaganbouchergo@gmail.com"><img src="https://img.shields.io/badge/Email-say_hello-9A0000?style=for-the-badge&labelColor=320000" alt="Email" /></a>
 </p>
