@@ -43,12 +43,6 @@ I'm a designer, and I write my own code. I've never managed to keep the two apar
   </tr>
 </table>
 
-<img src="assets/t-method.svg" width="100%" alt="How I work" />
-
-<img src="assets/method.svg" width="100%" alt="How I work. One: find the problem, through interviews, observation and what people already use. Two: shape it in Figma, flows then screens then a prototype, and testing decides what stays. Three: build it for real in React and TypeScript with Node and Firebase behind it. Four: put AI to work, with a person still making the final call." />
-
-> I work for the business, unless the business is my own. Then I work for the user. If people can tell they're being pushed, I've done it badly. &nbsp;[The full manifesto ›](https://keaganboucher.com/manifesto/)
-
 <img src="assets/t-more.svg" width="100%" alt="More work" />
 
 <table>
@@ -85,4 +79,4 @@ I'm a nerd at heart. Magic: The Gathering, pretty much any indie game, and any b
 
 <br>
 
-<p align="center"><sub>Knight: Albrecht Dürer, <i>Saint George on Horseback</i>, 1508. Method prints: Dürer, Rogier van der Weyden and Raphael. Public domain (CC0), National Gallery of Art.</sub></p>
+<p align="center"><sub>Knight: Albrecht Dürer, <i>Saint George on Horseback</i>, 1508. Public domain (CC0), National Gallery of Art.</sub></p>
